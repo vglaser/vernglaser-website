@@ -36,10 +36,10 @@ My empirical research relies on in-depth qualitative fieldwork. I have studied t
 ::: {.replist}
 
 ::: {.repitem}
-<span class="repitem__venue">Academy of Management Review · Forthcoming</span>
+<span class="repitem__venue">Academy of Management Review · 2026</span>
 <div class="repitem__title"><em>The Axiology of AI Agents: How Human-AI Interaction Transforms Values from Espoused to Enacted</em></div>
 <p class="repitem__why">As AI agents take on more of an organization's decisions, the values it actually enacts can drift from the ones it formally espouses. With Jennifer Sloan, Rodrigo Valadão, and Evelyn Micelotta, we trace how the interaction of people and AI transforms organizational values as work passes through layered AI systems, and we show how each round of enactment feeds back to reshape the values that come next.</p>
-<a class="repitem__link pub-doi" href="assets/papers/Glaser-et-al-Axiology-of-AI-Agents-AMR-accepted.pdf">Read the paper (PDF)</a>
+<a class="repitem__link pub-doi" href="assets/papers/Glaser-et-al-Axiology-of-AI-Agents-AMR-accepted.pdf">Read the paper (PDF)</a> · <a class="repitem__link pub-doi" href="https://doi.org/10.5465/amr.2024.0494">View on DOI</a>
 :::
 
 ::: {.repitem}
@@ -50,7 +50,7 @@ My empirical research relies on in-depth qualitative fieldwork. I have studied t
 :::
 
 ::: {.repitem}
-<span class="repitem__venue">Strategic Organization · Forthcoming</span>
+<span class="repitem__venue">Strategic Organization · 2026</span>
 <div class="repitem__title"><em>Robotic Artistry: Four Surprise Pathways for Gen-AI-Assisted Abductive Theorization</em></div>
 <p class="repitem__why">With Jennifer Sloan, we show how generative AI, used with care, can strengthen qualitative research. We identify four ways it can surface the surprises that drive theory building, along with practices that keep interpretation and meaning-making firmly in human hands.</p>
 <a class="repitem__link pub-doi" href="https://doi.org/10.1177/14761270261448648">View on DOI</a>
